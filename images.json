@@ -1,6 +1,11 @@
 {
   "images": [
     {
+      "pcr0": "e11bf9d24455f937796a31025b45a494847823e432667a51af98a09f70beebf315a1887546607628daebb84fe1d68a2d",
+      "commit": "bac5a61221c9",
+      "listed": "2026-12-23"
+    },
+    {
       "pcr0": "d3aca55d63044c90d3c291ab26c94fc044d451568facb348b06f817de6d333ddc81e33f83da8cea01078c14d69a6ae54",
       "commit": "b50c14eb5b5f",
       "listed": "2026-12-22"
@@ -14,11 +19,6 @@
       "pcr0": "a762e69a1e6c5e2300f7c1f0b631d69a1f4e9635e41c09a0a0b369c4f315568aae7d1e68dfea498ab9fa147bc0e185a5",
       "commit": "7492173365b5-dirty",
       "listed": "2026-12-21"
-    },
-    {
-      "pcr0": "ee11a087eff21e6d8db0b768fd667d3bdba505df45ad69f4777e9464080ce04c359f98f520ed7bc43372b87b6b08da2d",
-      "commit": "5297b88f44bf",
-      "listed": "2026-12-20"
     }
   ],
   "devices": "cec039181ea3065d95ab64fe22d0d6c56dd528b3b6b7f34d315794abe1901d2c8853ec6fe699dfe5420fff23602f2d61"
